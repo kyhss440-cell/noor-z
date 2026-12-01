@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ml"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ഇബാദത്ത് ലൈബ്രറി | NOOR</title><link rel="stylesheet" href="styles.css"></head><body>
+<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">ن</span><span>NOOR<small>نور · ഇസ്‌ലാമിക വിജ്ഞാനം</small></span></a><button class="menu-toggle" aria-label="മെനു തുറക്കുക" aria-expanded="false">☰</button><nav class="main-nav"><a href="index.html">ഹോം</a><a class="active" href="ibaadah.html">ഇബാദത്ത് ലൈബ്രറി</a><a href="salah.html">നമസ്കാരം</a><a href="hajj.html">ഹജ്ജ് & ഉംറ</a><a href="fasting.html">നോമ്പ്</a><a href="quran.html">ഖുർആൻ</a><a href="hadith.html">ഹദീസ്</a><a href="duas.html">ദുആകൾ</a><a href="haddad.html">ഹദ്ദാദ് പദത്തുകൾ</a></nav></header>
+<section class="page-hero"><p class="eyebrow">ഇബാദത്ത് · ദിക്റ് · ഹദീസ്</p><h1>ഓരോ ഇബാദത്തിനും ദിക്റുകളും ഹദീസുകളും</h1><p>പ്രമാണിക ഉറവിടങ്ങൾ സഹിതം ഓരോ ആരാധനാകർമ്മത്തിനും ദിക്റുകളും ഹദീസുകളും പഠിക്കാം.</p></section>
+<main class="content-wrap">
+  <section class="ibaadah-guide" id="ibaadah-guide"></section>
+  <section class="toolbar-section">
+    <div class="toolbar">
+      <div class="filter-pills" id="ibaadah-pills"></div>
+      <div class="toolbar-search"><input type="search" id="ibaadah-search" placeholder="ശീർഷകം, അർത്ഥം, ഉറവിടം തിരയുക"><button type="button">തിരയുക</button></div>
+      <span class="toolbar-count" id="ibaadah-count"></span>
+    </div>
+  </section>
+  <section class="hadith-day" id="hadith-day-section"><div id="hadith-day-content"></div></section>
+  <section id="ibaadah-grid" class="entry-grid"></section>
+  <section class="counter-section"><div class="counter-widget">
+    <p class="counter-label">ദിക്റ് എണ്ണൽ (തസ്ബീഹ്)</p>
+    <div id="tasbih-display" class="counter-display" aria-live="polite">0</div>
+    <div class="counter-meta"><span id="tasbih-target-text">ലക്ഷ്യം:</span> <span id="tasbih-target-val">100</span> · <span id="tasbih-saved"></span></div>
+    <div class="counter-progress"></div>
+    <div class="counter-controls">
+      <button class="btn-icon" id="tasbih-minus" title="കുറയ്ക്കുക">−</button>
+      <button class="btn-icon counter-reset" id="tasbih-reset" title="പുനസ्वरംഗീകരിക്കുക">↺</button>
+      <button class="btn-icon btn-add" id="tasbih-plus" title="കൂട്ടുക">+</button>
+    </div>
+    <div class="counter-row">
+      <label>ലക്ഷ്യം <input type="number" id="tasbih-target" value="100" min="1"></label>
+      <button class="button" id="tasbih-sound-toggle" aria-pressed="false">ശബ്ദം: ഓഫ്</button>
+      <button class="button button-light" id="tasbih-save">സേവ് ചെയ്യുക</button>
+    </div>
+    <p class="notice" style="margin-top:12px;font-size:12px">എണ്ണം നിങ്ങളുടെ ബ്രൗസറിൽ മാത്രം സേവ് ചെയ്യാം.</p>
+  </div></section>
+  <p class="notice" style="margin-top:26px">അറബി പാഠം, റഫറൻസുകൾ, ഗ്രേഡുകൾ എന്നിവ പ്രസിദ്ധ പതിപ്പുകളുമായി மீண்டும் പരിശോധിക്കുക. വിവർത്തനങ്ങൾ ആശയസംഗ്രഹമാണ്. വിശദമായ വിധികൾക്ക് യോഗ്യനായ അധ്യാപകനോ പണ്ഡിതനോ ആശ്രയിക്കുക.</p>
+</main>
+<footer class="site-footer"><a class="brand footer-brand" href="index.html"><span class="brand-mark">ن</span><span>NOOR<small>നൂർ · ഇസ്‌ലാമിക വിജ്ഞാനം</small></span></a><p>അറിവ് നേടൂ. ഉറവിടം പരിശോധിക്കൂ.</p><div class="footer-bottom"><span>© <span id="year"></span> NOOR</span><span>ഉപകാരപ്രദമായ അറിവിനായി.</span></div></footer>
+<script src="app.js"></script><script src="ibaadah.js"></script></body></html>
